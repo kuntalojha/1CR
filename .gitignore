@@ -1,5 +1,6 @@
 /node_modules
 *.pdf
+*.class
 dosc/.vitepress/dist
 dosc/.vitepress/cache
 /docs/frontend/javascript/complete-javascript-course-master/

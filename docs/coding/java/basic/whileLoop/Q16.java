@@ -1,7 +1,7 @@
 /*
 * Question: Check whether the given number is a Perfect number.
 * @author: [Kuntal Ojh]
-* Date: 05-07-2026
+* Date: 06-07-2026
 */
 
 
